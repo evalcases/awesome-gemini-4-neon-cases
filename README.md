@@ -1,3 +1,5 @@
+<a href="https://www.evalcases.com/models/gemini-4-neon"><img src="assets/banner.png" width="100%" alt="Gemini 4 Neon examples &amp; prompts on VibeBench"></a>
+
 # Awesome Gemini 4 Neon cases: examples & prompts
 
 > “Frontier-level intelligence with fast end-to-end task completion.” — [Google](https://x.com/GoogleAI/status/2123168242797809944)
