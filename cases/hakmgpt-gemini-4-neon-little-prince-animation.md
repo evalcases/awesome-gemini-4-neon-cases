@@ -13,7 +13,7 @@ A Gemini 4 Neon Arena output, posted by Hakm, tells a Little Prince-style story:
 
 ## Output
 
-[![Gemini 4 Neon Little Prince Style Animation — watch on EvalCases](https://files.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation/x-image-b130a57cad98.jpg)](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
+[![Gemini 4 Neon Little Prince Style Animation — watch on EvalCases](../assets/hakmgpt-gemini-4-neon-little-prince-animation.jpg)](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
 
