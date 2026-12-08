@@ -13,9 +13,9 @@ Gemini 4 Neon coded a short in which a pelican rides a bicycle built from the te
 
 ## Output
 
-[![Gemini 4 Neon Typographic Pelican on a Bicycle — play on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography/x-image-14c2e5fd92cb.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
+[![Gemini 4 Neon Typographic Pelican on a Bicycle — watch on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography/x-image-14c2e5fd92cb.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography) · [Video file](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography/x-video-db8c554a70e7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
 
 ---
 [Original post](https://x.com/chetaslua/status/2128800489404051899) by @chetaslua · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)

@@ -13,9 +13,9 @@ alexanderchen used Gemini 4 Neon in Antigravity to build Paper Terrain, which ra
 
 ## Output
 
-[![Gemini 4 Neon: Paper Terrain Historic Maps in 3D — play on EvalCases](https://files.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain/x-image-d142bf896f5a.jpg)](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
+[![Gemini 4 Neon: Paper Terrain Historic Maps in 3D — watch on EvalCases](https://files.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain/x-image-d142bf896f5a.jpg)](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain) · [Video file](https://files.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain/x-video-4f1ff8eafcdf.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
 
 **Note:** Author says the project was made in Antigravity with Gemini 4 Neon, using public USGS elevation and historic map imagery.
 

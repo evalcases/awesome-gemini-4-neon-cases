@@ -13,9 +13,9 @@ LuminaBench shows a Gemini 4 Neon routing result in Arena: a studio turntable of
 
 ## Output
 
-[![Gemini 4 Neon Arena F1 Car, Maren M25 — play on EvalCases](https://files.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car/x-image-ff330913dd3f.jpg)](https://www.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car)
+[![Gemini 4 Neon Arena F1 Car, Maren M25 — watch on EvalCases](https://files.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car/x-image-ff330913dd3f.jpg)](https://www.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car) · [Video file](https://files.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car/x-video-4dd74b0e31d0.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car)
 
 **Note:** Shown as a Gemini 4 Neon routing result in Arena.
 

@@ -14,9 +14,9 @@ A photorealistic Blender lab scene of labeled gas discharge tubes and Bunsen bur
 
 ## Output
 
-[![Blender Gas Discharge Lab Simulation — play on EvalCases](https://files.evalcases.com/cases/blender-gas-discharge-lab-simulation/video-1-poster-832745fa8e00.jpg)](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
+[![Blender Gas Discharge Lab Simulation — watch on EvalCases](https://files.evalcases.com/cases/blender-gas-discharge-lab-simulation/video-1-poster-832745fa8e00.jpg)](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation) · [Video file](https://files.evalcases.com/cases/blender-gas-discharge-lab-simulation/video-1-a540e99a485a.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
 
 **Note:** Via @sundarpichai on X (Google launch post). Modeled in Antigravity via Blender MCP. The clip is an edited Google promo that ends on a Gemini 4 Neon title card.
 

@@ -13,9 +13,9 @@ Google Japan used Gemini 4 Neon to build a Christmas tree out of letters and sym
 
 ## Output
 
-[![Gemini 4 Neon Christmas Tree of Characters That Becomes a QR Code — play on EvalCases](https://files.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr/x-image-a59e7dc59fa0.jpg)](https://www.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr)
+[![Gemini 4 Neon Christmas Tree of Characters That Becomes a QR Code — watch on EvalCases](https://files.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr/x-image-a59e7dc59fa0.jpg)](https://www.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr) · [Video file](https://files.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr/x-video-c684d934246c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr)
 
 ---
 [Original post](https://x.com/googlejapan/status/2128821619762090115) by @googlejapan · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr)

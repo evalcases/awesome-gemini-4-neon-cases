@@ -14,9 +14,9 @@ Chetaslua used Gemini 4 Neon with code and Blender to remake a pelican-on-a-bicy
 
 ## Output
 
-[![Gemini 4 Neon and Blender Pelican Bicycle Short — play on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short/x-image-7a011371efb4.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
+[![Gemini 4 Neon and Blender Pelican Bicycle Short — watch on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short/x-image-7a011371efb4.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short) · [Video file](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short/x-video-29cb7f9a8183.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
 
 **Note:** Author says this is a remake after Google Developers liked the earlier video; rendered on Higgsfield GPUs.
 

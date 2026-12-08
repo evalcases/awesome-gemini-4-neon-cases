@@ -84,9 +84,9 @@ Assume the user prompt is short and casual. Before writing any rendering code, w
 
 ## Output
 
-[![Gemini 4 Neon Pixel-Art Matrix Helicopter Scene — play on EvalCases](https://files.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel/x-image-1853bc425f30.jpg)](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
+[![Gemini 4 Neon Pixel-Art Matrix Helicopter Scene — watch on EvalCases](https://files.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel/x-image-1853bc425f30.jpg)](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel) · [Video file](https://files.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel/x-video-494b7a99de5e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
 
 **Note:** 作者写了 xhigh 档位。
 

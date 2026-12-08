@@ -13,9 +13,9 @@ A 3D Formula 1 car viewer with a showroom turntable, X-ray and exploded views, p
 
 ## Output
 
-[![F1 Car Inspection and Destruction Lab — play on EvalCases](https://files.evalcases.com/cases/f1-car-inspection-destruction-lab/video-1-poster-ded43319d1c2.jpg)](https://www.evalcases.com/cases/f1-car-inspection-destruction-lab)
+[![F1 Car Inspection and Destruction Lab — watch on EvalCases](https://files.evalcases.com/cases/f1-car-inspection-destruction-lab/video-1-poster-ded43319d1c2.jpg)](https://www.evalcases.com/cases/f1-car-inspection-destruction-lab)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/f1-car-inspection-destruction-lab) · [Video file](https://files.evalcases.com/cases/f1-car-inspection-destruction-lab/video-1-eafc75632351.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/f1-car-inspection-destruction-lab)
 
 **Note:** Via @Conor_D_Dart on X (first impressions of Gemini 4 Neon). The video walks through showroom inspect, race-day lighting, suspension X-ray and dismantle, a projectile launcher, a 220 km/h crash test and a 10-meter drop test.
 

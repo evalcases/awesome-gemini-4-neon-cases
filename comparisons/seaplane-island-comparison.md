@@ -14,9 +14,9 @@ A one-shot low-poly seaplane flying over island waters — GLM-5.4's livelier oc
 
 ## Side-by-side output
 
-[![Seaplane Island — GLM-5.4 vs Gemini 4 Neon — play on EvalCases](https://files.evalcases.com/cases/seaplane-island-comparison/video-1-poster-ae480f2c433d.jpg)](https://www.evalcases.com/cases/seaplane-island-comparison)
+[![Seaplane Island — GLM-5.4 vs Gemini 4 Neon — watch on EvalCases](https://files.evalcases.com/cases/seaplane-island-comparison/video-1-poster-ae480f2c433d.jpg)](https://www.evalcases.com/cases/seaplane-island-comparison)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/seaplane-island-comparison) · [Video file](https://files.evalcases.com/cases/seaplane-island-comparison/video-1-f9a7e831ee9e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seaplane-island-comparison)
 
 ## What the author said
 

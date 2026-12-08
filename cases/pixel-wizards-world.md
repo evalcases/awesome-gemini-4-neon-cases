@@ -14,9 +14,9 @@ A Three.js pixel-art scene that resolves from an LED dot-matrix into a cherry-bl
 
 ## Output
 
-[![A Pixel Wizard's World — play on EvalCases](https://files.evalcases.com/cases/pixel-wizards-world/video-1-poster-a67d06bae863.jpg)](https://www.evalcases.com/cases/pixel-wizards-world)
+[![A Pixel Wizard's World — watch on EvalCases](https://files.evalcases.com/cases/pixel-wizards-world/video-1-poster-a67d06bae863.jpg)](https://www.evalcases.com/cases/pixel-wizards-world)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/pixel-wizards-world) · [Video file](https://files.evalcases.com/cases/pixel-wizards-world/video-1-8182c5b18df4.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/pixel-wizards-world)
 
 **Note:** Via @thtbee_ on X. Built in Antigravity from a set of reference images, with little written prompting; the images aren't included. Three passes to reach the final polish; used 39% of the 5-hour and 11% of the weekly limit. The author singles out the moment at 0:16.
 

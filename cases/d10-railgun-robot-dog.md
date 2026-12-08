@@ -14,9 +14,9 @@ A Three.js WebGPU robot dog with a mounted railgun, built from a single referenc
 
 ## Output
 
-[![D-10 Railgun Robot Dog — play on EvalCases](https://files.evalcases.com/cases/d10-railgun-robot-dog/video-1-poster-e6aee541619e.jpg)](https://www.evalcases.com/cases/d10-railgun-robot-dog)
+[![D-10 Railgun Robot Dog — watch on EvalCases](https://files.evalcases.com/cases/d10-railgun-robot-dog/video-1-poster-e6aee541619e.jpg)](https://www.evalcases.com/cases/d10-railgun-robot-dog)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/d10-railgun-robot-dog) · [Video file](https://files.evalcases.com/cases/d10-railgun-robot-dog/video-1-d0d61be2e6d6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/d10-railgun-robot-dog)
 
 **Note:** Via @thebuggeddev on X. Given one reference image of a robotic dog with a railgun and asked to build it in 3D, with no instructions about physics or animation; the image isn't included. Author says it felt much faster than Gemini 4 Carbon.
 

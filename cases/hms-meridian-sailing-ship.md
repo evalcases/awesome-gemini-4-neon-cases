@@ -14,9 +14,9 @@ An interactive 3D frigate under full sail on a realistic open ocean, with clean 
 
 ## Output
 
-[![HMS Meridian Interactive Sailing Ship — play on EvalCases](https://files.evalcases.com/cases/hms-meridian-sailing-ship/video-1-poster-18189a279c9e.jpg)](https://www.evalcases.com/cases/hms-meridian-sailing-ship)
+[![HMS Meridian Interactive Sailing Ship — watch on EvalCases](https://files.evalcases.com/cases/hms-meridian-sailing-ship/video-1-poster-18189a279c9e.jpg)](https://www.evalcases.com/cases/hms-meridian-sailing-ship)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/hms-meridian-sailing-ship) · [Video file](https://files.evalcases.com/cases/hms-meridian-sailing-ship/video-1-aecb3025fd34.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/hms-meridian-sailing-ship)
 
 **Note:** Via @abhinavflac on X. Zero-shot prompt; the author praises the realism and the hull/water separation and says it beat GPT-6.2 Sol and GPT-6.2 Astra on this task.
 

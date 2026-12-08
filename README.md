@@ -2,7 +2,7 @@
 
 > “Frontier-level intelligence with fast end-to-end task completion.” — [Google](https://x.com/GoogleAI/status/2123168242797809944)
 
-The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Each file has the context, the prompt when the author shared it, the output, and a link to the work on evalcases.com, where you can watch or run it and compare it with other models.
+The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the work on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
 **Released:** 2026-11-18  
@@ -10,42 +10,42 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 
 ## Works (19)
 
-| Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|
-| [Blender Gas Discharge Lab Simulation](cases/blender-gas-discharge-lab-simulation.md) | Simulations & effects | @sundarpichai | 14k | — |
-| [Holographic Tarot Card GIF](cases/holographic-tarot-card-gif.md) | 3D objects | @aiiii498 | 3.7k | — |
-| [Gemini 4 Neon Typographic Pelican on a Bicycle](cases/chetaslua-gemini-4-neon-pelican-prompt-typography.md) | Animation & video | @chetaslua | 3.4k | — |
-| [D-10 Railgun Robot Dog](cases/d10-railgun-robot-dog.md) | 3D objects | @thebuggeddev | 2.7k | — |
-| [Neon Character Reveal Motion Graphics](cases/neon-character-reveal-motion-graphics.md) | Animation & video | @chetaslua | 1.9k | — |
-| [A Pixel Wizard's World](cases/pixel-wizards-world.md) | 3D worlds | @thtbee_ | 613 | — |
-| [HMS Meridian Interactive Sailing Ship](cases/hms-meridian-sailing-ship.md) | Games | @abhinavflac | 574 | — |
-| [Outpost Kyber Tower Defense](cases/outpost-kyber-tower-defense.md) | Games | @DeryaTR_ | 525 | — |
-| [Gemini 4 Neon Arena F1 Car, Maren M25](cases/luminabench-gemini-4-neon-arena-f1-car.md) | 3D objects | @LuminaBench | 508 | — |
-| [Iron Rotor 3D Flight Combat Game](cases/iron-rotor-flight-combat-game.md) | Games | @ai_for_success | 462 | — |
-| [Gemini 4 Neon: Paper Terrain Historic Maps in 3D](cases/alexanderchen-gemini-4-neon-paper-terrain.md) | 3D objects | @alexanderchen | 445 | — |
-| [Pacific Floatplane Seaplane Sim](cases/seaplane-sim-five-cameras.md) | Games | @LuminaBench | 419 | — |
-| [Gemini 4 Neon and Blender Pelican Bicycle Short](cases/chetaslua-gemini-4-neon-pelican-blender-short.md) | Animation & video | @chetaslua | 308 | — |
-| [Gemini 4 Neon Pixel-Art Matrix Helicopter Scene](cases/majidmanzarpour-gemini-4-neon-matrix-pixel.md) | 2D graphics | @majidmanzarpour | 308 | — |
-| [Gemini 4 Neon Christmas Tree of Characters That Becomes a QR Code](cases/googlejapan-gemini-4-neon-christmas-tree-qr.md) | Animation & video | @googlejapan | 267 | — |
-| [Gemini 4 Neon Little Prince Style Animation](cases/hakmgpt-gemini-4-neon-little-prince-animation.md) | Animation & video | @hakmgpt | 175 | — |
-| [Neon 1950s-Style Short Film](cases/neon-1950s-short-film.md) | Animation & video | @gracepursuits | 154 | — |
-| [Gemini 4 Neon: Stickman Fight in 3D, Pure Code in Blender](cases/chetaslua-gemini-4-neon-blender-stickman-fight.md) | Animation & video | @chetaslua | 127 | — |
-| [F1 Car Inspection and Destruction Lab](cases/f1-car-inspection-destruction-lab.md) | Games | @Conor_D_Dart | 41 | — |
+| Preview | Work | Category | Author | Likes | Bookmarks |
+|---|---|---|---|---|---|
+| <a href="https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation"><img src="https://files.evalcases.com/cases/blender-gas-discharge-lab-simulation/video-1-poster-832745fa8e00.jpg" width="240" alt="Blender Gas Discharge Lab Simulation"></a> | [Blender Gas Discharge Lab Simulation](cases/blender-gas-discharge-lab-simulation.md) | Simulations & effects | @sundarpichai | 14k | — |
+| <a href="https://www.evalcases.com/cases/holographic-tarot-card-gif"><img src="https://files.evalcases.com/cases/holographic-tarot-card-gif/video-1-poster-6765b3cbc82c.jpg" width="240" alt="Holographic Tarot Card GIF"></a> | [Holographic Tarot Card GIF](cases/holographic-tarot-card-gif.md) | 3D objects | @aiiii498 | 3.7k | — |
+| <a href="https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography"><img src="https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography/x-image-14c2e5fd92cb.jpg" width="240" alt="Gemini 4 Neon Typographic Pelican on a Bicycle"></a> | [Gemini 4 Neon Typographic Pelican on a Bicycle](cases/chetaslua-gemini-4-neon-pelican-prompt-typography.md) | Animation & video | @chetaslua | 3.4k | — |
+| <a href="https://www.evalcases.com/cases/d10-railgun-robot-dog"><img src="https://files.evalcases.com/cases/d10-railgun-robot-dog/video-1-poster-e6aee541619e.jpg" width="240" alt="D-10 Railgun Robot Dog"></a> | [D-10 Railgun Robot Dog](cases/d10-railgun-robot-dog.md) | 3D objects | @thebuggeddev | 2.7k | — |
+| <a href="https://www.evalcases.com/cases/neon-character-reveal-motion-graphics"><img src="https://files.evalcases.com/cases/neon-character-reveal-motion-graphics/video-1-poster-f73f6627a73a.jpg" width="240" alt="Neon Character Reveal Motion Graphics"></a> | [Neon Character Reveal Motion Graphics](cases/neon-character-reveal-motion-graphics.md) | Animation & video | @chetaslua | 1.9k | — |
+| <a href="https://www.evalcases.com/cases/pixel-wizards-world"><img src="https://files.evalcases.com/cases/pixel-wizards-world/video-1-poster-a67d06bae863.jpg" width="240" alt="A Pixel Wizard's World"></a> | [A Pixel Wizard's World](cases/pixel-wizards-world.md) | 3D worlds | @thtbee_ | 613 | — |
+| <a href="https://www.evalcases.com/cases/hms-meridian-sailing-ship"><img src="https://files.evalcases.com/cases/hms-meridian-sailing-ship/video-1-poster-18189a279c9e.jpg" width="240" alt="HMS Meridian Interactive Sailing Ship"></a> | [HMS Meridian Interactive Sailing Ship](cases/hms-meridian-sailing-ship.md) | Games | @abhinavflac | 574 | — |
+| <a href="https://www.evalcases.com/cases/outpost-kyber-tower-defense"><img src="https://files.evalcases.com/cases/outpost-kyber-tower-defense/cover-25cad06849c7.jpg" width="240" alt="Outpost Kyber Tower Defense"></a> | [Outpost Kyber Tower Defense](cases/outpost-kyber-tower-defense.md) | Games | @DeryaTR_ | 525 | — |
+| <a href="https://www.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car"><img src="https://files.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car/x-image-ff330913dd3f.jpg" width="240" alt="Gemini 4 Neon Arena F1 Car, Maren M25"></a> | [Gemini 4 Neon Arena F1 Car, Maren M25](cases/luminabench-gemini-4-neon-arena-f1-car.md) | 3D objects | @LuminaBench | 508 | — |
+| <a href="https://www.evalcases.com/cases/iron-rotor-flight-combat-game"><img src="https://files.evalcases.com/cases/iron-rotor-flight-combat-game/video-1-poster-42a809a72c55.jpg" width="240" alt="Iron Rotor 3D Flight Combat Game"></a> | [Iron Rotor 3D Flight Combat Game](cases/iron-rotor-flight-combat-game.md) | Games | @ai_for_success | 462 | — |
+| <a href="https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain"><img src="https://files.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain/x-image-d142bf896f5a.jpg" width="240" alt="Gemini 4 Neon: Paper Terrain Historic Maps in 3D"></a> | [Gemini 4 Neon: Paper Terrain Historic Maps in 3D](cases/alexanderchen-gemini-4-neon-paper-terrain.md) | 3D objects | @alexanderchen | 445 | — |
+| <a href="https://www.evalcases.com/cases/seaplane-sim-five-cameras"><img src="https://files.evalcases.com/cases/seaplane-sim-five-cameras/video-1-poster-28afd678cca1.jpg" width="240" alt="Pacific Floatplane Seaplane Sim"></a> | [Pacific Floatplane Seaplane Sim](cases/seaplane-sim-five-cameras.md) | Games | @LuminaBench | 419 | — |
+| <a href="https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short"><img src="https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short/x-image-7a011371efb4.jpg" width="240" alt="Gemini 4 Neon and Blender Pelican Bicycle Short"></a> | [Gemini 4 Neon and Blender Pelican Bicycle Short](cases/chetaslua-gemini-4-neon-pelican-blender-short.md) | Animation & video | @chetaslua | 308 | — |
+| <a href="https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel"><img src="https://files.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel/x-image-1853bc425f30.jpg" width="240" alt="Gemini 4 Neon Pixel-Art Matrix Helicopter Scene"></a> | [Gemini 4 Neon Pixel-Art Matrix Helicopter Scene](cases/majidmanzarpour-gemini-4-neon-matrix-pixel.md) | 2D graphics | @majidmanzarpour | 308 | — |
+| <a href="https://www.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr"><img src="https://files.evalcases.com/cases/googlejapan-gemini-4-neon-christmas-tree-qr/x-image-a59e7dc59fa0.jpg" width="240" alt="Gemini 4 Neon Christmas Tree of Characters That Becomes a QR Code"></a> | [Gemini 4 Neon Christmas Tree of Characters That Becomes a QR Code](cases/googlejapan-gemini-4-neon-christmas-tree-qr.md) | Animation & video | @googlejapan | 267 | — |
+| <a href="https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation"><img src="https://files.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation/x-image-b130a57cad98.jpg" width="240" alt="Gemini 4 Neon Little Prince Style Animation"></a> | [Gemini 4 Neon Little Prince Style Animation](cases/hakmgpt-gemini-4-neon-little-prince-animation.md) | Animation & video | @hakmgpt | 175 | — |
+| <a href="https://www.evalcases.com/cases/neon-1950s-short-film"><img src="https://files.evalcases.com/cases/neon-1950s-short-film/video-1-poster-916f570a42a6.jpg" width="240" alt="Neon 1950s-Style Short Film"></a> | [Neon 1950s-Style Short Film](cases/neon-1950s-short-film.md) | Animation & video | @gracepursuits | 154 | — |
+| <a href="https://www.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight"><img src="https://files.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight/x-image-728bf1612dd0.jpg" width="240" alt="Gemini 4 Neon: Stickman Fight in 3D, Pure Code in Blender"></a> | [Gemini 4 Neon: Stickman Fight in 3D, Pure Code in Blender](cases/chetaslua-gemini-4-neon-blender-stickman-fight.md) | Animation & video | @chetaslua | 127 | — |
+| <a href="https://www.evalcases.com/cases/f1-car-inspection-destruction-lab"><img src="https://files.evalcases.com/cases/f1-car-inspection-destruction-lab/video-1-poster-ded43319d1c2.jpg" width="240" alt="F1 Car Inspection and Destruction Lab"></a> | [F1 Car Inspection and Destruction Lab](cases/f1-car-inspection-destruction-lab.md) | Games | @Conor_D_Dart | 41 | — |
 
 ## Comparisons (8)
 
 Gemini 4 Neon side by side with other models. Each comparison also appears in the other models' repos.
 
-| Work | Category | Author | Likes | Bookmarks |
-|---|---|---|---|---|
-| [Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1](comparisons/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.md) | 3D objects | @noclipepe | 265 | 169 |
-| [The Crown Between Continents — GLM-5.4 vs Fable 5.2](comparisons/crown-between-continents-comparison.md) | 3D objects | @SPAC89 | 283 | — |
-| [Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon](comparisons/minimax-m4-vs-gemini-4-neon-peacock-bike.md) | 2D graphics | @SahilPanhotra | 173 | — |
-| [MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park](comparisons/rezait00-minimax-m4-vs-opus-5-5-light-park.md) | Animation & video | @RezAIT00 | 112 | 23 |
-| [Gemini 4 Neon vs MiniMax M4 West Pagoda Garden](comparisons/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden.md) | 3D worlds | @notjazii | 149 | — |
-| [Seaplane Island — GLM-5.4 vs Gemini 4 Neon](comparisons/seaplane-island-comparison.md) | 3D worlds | @Mr_Salio | 134 | — |
-| [Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck](comparisons/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck.md) | 3D objects | @maxt3chno | 76 | 28 |
-| [Build an Engine: Four-Model Comparison](comparisons/build-an-engine-four-models.md) | 3D objects | @kinderlayer | 121 | — |
+| Preview | Work | Category | Author | Likes | Bookmarks |
+|---|---|---|---|---|---|
+| <a href="https://www.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego"><img src="https://files.evalcases.com/cases/noclipepe-qwen4-35b-m4-neon-ecto-1-lego/x-image-616e12a57dee.jpg" width="240" alt="Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1"></a> | [Qwen4-35B vs MiniMax M4 vs Gemini 4 Neon: LEGO Ecto-1](comparisons/noclipepe-qwen4-35b-m4-neon-ecto-1-lego.md) | 3D objects | @noclipepe | 265 | 169 |
+| <a href="https://www.evalcases.com/cases/crown-between-continents-comparison"><img src="https://files.evalcases.com/cases/crown-between-continents-comparison/video-1-poster-b9b0e6b3bb51.jpg" width="240" alt="The Crown Between Continents — GLM-5.4 vs Fable 5.2"></a> | [The Crown Between Continents — GLM-5.4 vs Fable 5.2](comparisons/crown-between-continents-comparison.md) | 3D objects | @SPAC89 | 283 | — |
+| <a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-peacock-bike"><img src="assets/minimax-m4-vs-gemini-4-neon-peacock-bike.jpg" width="240" alt="Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon"></a> | [Peacock on a Bicycle: MiniMax M4 vs Gemini 4 Neon](comparisons/minimax-m4-vs-gemini-4-neon-peacock-bike.md) | 2D graphics | @SahilPanhotra | 173 | — |
+| <a href="https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park"><img src="https://files.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park/x-image-d820ece296c1.jpg" width="240" alt="MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park"></a> | [MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park](comparisons/rezait00-minimax-m4-vs-opus-5-5-light-park.md) | Animation & video | @RezAIT00 | 112 | 23 |
+| <a href="https://www.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden"><img src="https://files.evalcases.com/cases/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden/x-image-a9b3218c7630.jpg" width="240" alt="Gemini 4 Neon vs MiniMax M4 West Pagoda Garden"></a> | [Gemini 4 Neon vs MiniMax M4 West Pagoda Garden](comparisons/notjazii-gemini-4-neon-vs-minimax-m4-pagoda-garden.md) | 3D worlds | @notjazii | 149 | — |
+| <a href="https://www.evalcases.com/cases/seaplane-island-comparison"><img src="https://files.evalcases.com/cases/seaplane-island-comparison/video-1-poster-ae480f2c433d.jpg" width="240" alt="Seaplane Island — GLM-5.4 vs Gemini 4 Neon"></a> | [Seaplane Island — GLM-5.4 vs Gemini 4 Neon](comparisons/seaplane-island-comparison.md) | 3D worlds | @Mr_Salio | 134 | — |
+| <a href="https://www.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck"><img src="https://files.evalcases.com/cases/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck/x-image-0859b370334a.jpg" width="240" alt="Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck"></a> | [Gemini 4 Neon vs Opus 5.5 Post-Apocalyptic Ice Cream Truck](comparisons/maxt3chno-gemini-4-neon-vs-opus-5-5-ice-cream-truck.md) | 3D objects | @maxt3chno | 76 | 28 |
+| <a href="https://www.evalcases.com/cases/build-an-engine-four-models"><img src="https://files.evalcases.com/cases/build-an-engine-four-models/video-1-poster-de49c79e281f.jpg" width="240" alt="Build an Engine: Four-Model Comparison"></a> | [Build an Engine: Four-Model Comparison](comparisons/build-an-engine-four-models.md) | 3D objects | @kinderlayer | 121 | — |
 
 ## What gets in
 

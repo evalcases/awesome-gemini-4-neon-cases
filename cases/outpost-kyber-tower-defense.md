@@ -13,6 +13,8 @@ A playable 3D sci-fi tower defense game: defend a shielded outpost core from wav
 
 ## Output
 
+[![Outpost Kyber Tower Defense](https://files.evalcases.com/cases/outpost-kyber-tower-defense/cover-25cad06849c7.jpg)](https://www.evalcases.com/cases/outpost-kyber-tower-defense)
+
 [Output link](https://outpost-kyber.vercel.app)
 
 **Run metrics:** total 1200.0s

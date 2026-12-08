@@ -15,9 +15,9 @@ A 3D browser seaplane simulator of a DHC-2 Beaver floatplane on an open tropical
 
 **Settings:** reasoning effort xhigh
 
-[![Pacific Floatplane Seaplane Sim — play on EvalCases](https://files.evalcases.com/cases/seaplane-sim-five-cameras/video-1-poster-28afd678cca1.jpg)](https://www.evalcases.com/cases/seaplane-sim-five-cameras)
+[![Pacific Floatplane Seaplane Sim — watch on EvalCases](https://files.evalcases.com/cases/seaplane-sim-five-cameras/video-1-poster-28afd678cca1.jpg)](https://www.evalcases.com/cases/seaplane-sim-five-cameras)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/seaplane-sim-five-cameras) · [Video file](https://files.evalcases.com/cases/seaplane-sim-five-cameras/video-1-a6b6c614e5a6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seaplane-sim-five-cameras)
 
 **Note:** Via @LuminaBench on X ("Gemini 4 Neon xhigh 3D seaplane test"; also shared by @AnikaCodes). Camera views: Hero, Floats, Wingtip, Aerial, Tail Chase.
 

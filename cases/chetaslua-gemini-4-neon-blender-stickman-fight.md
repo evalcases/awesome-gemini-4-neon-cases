@@ -14,9 +14,9 @@ chetaslua had Gemini 4 Neon write Blender code for a 3D stickman fight, run on e
 
 ## Output
 
-[![Gemini 4 Neon: Stickman Fight in 3D, Pure Code in Blender — play on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight/x-image-728bf1612dd0.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight)
+[![Gemini 4 Neon: Stickman Fight in 3D, Pure Code in Blender — watch on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight/x-image-728bf1612dd0.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight) · [Video file](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight/x-video-7037d0f1058a.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight)
 
 ---
 [Original post](https://x.com/chetaslua/status/2129804659716243940) by @chetaslua · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-blender-stickman-fight)

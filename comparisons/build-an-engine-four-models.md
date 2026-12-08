@@ -19,9 +19,9 @@ build an engine
 
 ## Side-by-side output
 
-[![Build an Engine: Four-Model Comparison — play on EvalCases](https://files.evalcases.com/cases/build-an-engine-four-models/video-1-poster-de49c79e281f.jpg)](https://www.evalcases.com/cases/build-an-engine-four-models)
+[![Build an Engine: Four-Model Comparison — watch on EvalCases](https://files.evalcases.com/cases/build-an-engine-four-models/video-1-poster-de49c79e281f.jpg)](https://www.evalcases.com/cases/build-an-engine-four-models)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/build-an-engine-four-models) · [Video file](https://files.evalcases.com/cases/build-an-engine-four-models/video-1-lkUZP1pIjTMjP9yh.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/build-an-engine-four-models)
 
 ## What the author said
 

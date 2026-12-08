@@ -22,9 +22,9 @@ A 15-second code-generated motion-graphics trailer introducing a 3D anime street
 
 ## Output
 
-[![Neon Character Reveal Motion Graphics — play on EvalCases](https://files.evalcases.com/cases/neon-character-reveal-motion-graphics/video-1-poster-f73f6627a73a.jpg)](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
+[![Neon Character Reveal Motion Graphics — watch on EvalCases](https://files.evalcases.com/cases/neon-character-reveal-motion-graphics/video-1-poster-f73f6627a73a.jpg)](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics) · [Video file](https://files.evalcases.com/cases/neon-character-reveal-motion-graphics/video-1-3267d8317204.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
 
 **Note:** Via @chetaslua on X. Pure JS code, not a single external asset. The author's reply credits the prompt to @Nexoxh (https://x.com/Nexoxh/status/2122963027976749188), originally written for a video model; the result titles the character NEON instead of AO.
 

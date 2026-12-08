@@ -14,9 +14,9 @@ A playable Three.js pixel-art flight combat game over an alpine archipelago with
 
 ## Output
 
-[![Iron Rotor 3D Flight Combat Game — play on EvalCases](https://files.evalcases.com/cases/iron-rotor-flight-combat-game/video-1-poster-42a809a72c55.jpg)](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
+[![Iron Rotor 3D Flight Combat Game — watch on EvalCases](https://files.evalcases.com/cases/iron-rotor-flight-combat-game/video-1-poster-42a809a72c55.jpg)](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/iron-rotor-flight-combat-game) · [Video file](https://files.evalcases.com/cases/iron-rotor-flight-combat-game/video-1-adb3e95e111d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
 
 **Note:** Via @ai_for_success on X. Built with the Swarm feature in Antigravity; per the author's write-up, 3D models and pilot portraits came from Magnific MCP (Tripo v3.1 image-to-3D) and were rigged in Blender 5.2. Playable at https://ashutoshai.com/showcase/d/iron-rotor (can't be embedded).
 
