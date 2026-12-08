@@ -1,4 +1,4 @@
-# Awesome Gemini 4 Neon cases
+# Awesome Gemini 4 Neon cases: examples & prompts
 
 > “Frontier-level intelligence with fast end-to-end task completion.” — [Google](https://x.com/GoogleAI/status/2123168242797809944)
 
