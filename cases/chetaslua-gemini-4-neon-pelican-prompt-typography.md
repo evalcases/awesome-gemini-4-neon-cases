@@ -9,7 +9,7 @@ Gemini 4 Neon coded a short in which a pelican rides a bicycle built from the te
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 378k views · 3.4k likes · 158 reposts · 111 replies (as of 2026-12-07) |
+| Original post | 392k views · 3.4k likes · 163 reposts · 648 bookmarks · 115 replies (as of 2026-12-08) |
 
 ## Output
 

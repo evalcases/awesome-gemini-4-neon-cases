@@ -10,7 +10,7 @@ Chetaslua used Gemini 4 Neon with code and Blender to remake a pelican-on-a-bicy
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 16k views · 308 likes · 10 reposts · 34 replies (as of 2026-12-07) |
+| Original post | 16k views · 310 likes · 10 reposts · 99 bookmarks · 34 replies (as of 2026-12-08) |
 
 ## Output
 
