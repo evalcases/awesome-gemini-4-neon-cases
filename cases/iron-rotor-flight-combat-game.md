@@ -1,6 +1,6 @@
 # Iron Rotor 3D Flight Combat Game
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/iron-rotor-flight-combat-game
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/iron-rotor-flight-combat-game
 
 A playable Three.js pixel-art flight combat game over an alpine archipelago with a stealth jet and an attack gunship, five campaign missions, a carrier boss, multi-lock missiles, painterly outline post-processing and procedural Web Audio, on desktop and mobile.
 
@@ -14,13 +14,13 @@ A playable Three.js pixel-art flight combat game over an alpine archipelago with
 
 ## Output
 
-[![Iron Rotor 3D Flight Combat Game — watch on EvalCases](https://files.evalcases.com/cases/iron-rotor-flight-combat-game/video-1-poster-42a809a72c55.jpg)](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
+[![Iron Rotor 3D Flight Combat Game — watch on VibeBench](https://files.evalcases.com/cases/iron-rotor-flight-combat-game/video-1-poster-42a809a72c55.jpg)](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
 
 **Note:** Via @ai_for_success on X. Built with the Swarm feature in Antigravity; per the author's write-up, 3D models and pilot portraits came from Magnific MCP (Tripo v3.1 image-to-3D) and were rigged in Blender 5.2. Playable at https://ashutoshai.com/showcase/d/iron-rotor (can't be embedded).
 
 ---
-[Original post](https://x.com/ai_for_success/status/2123239282626478306) by @ai_for_success · added to EvalCases on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
+[Original post](https://x.com/ai_for_success/status/2123239282626478306) by @ai_for_success · added to VibeBench on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/iron-rotor-flight-combat-game)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

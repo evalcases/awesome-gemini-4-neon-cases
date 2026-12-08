@@ -1,6 +1,6 @@
 # Gemini 4 Neon Typographic Pelican on a Bicycle
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography
 
 Gemini 4 Neon coded a short in which a pelican rides a bicycle built from the text of famous prompts, with typographic roads, a sunset, and a thought bubble asking how many r's are in strawberry.
 
@@ -13,11 +13,11 @@ Gemini 4 Neon coded a short in which a pelican rides a bicycle built from the te
 
 ## Output
 
-[![Gemini 4 Neon Typographic Pelican on a Bicycle — watch on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography/x-image-14c2e5fd92cb.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
+[![Gemini 4 Neon Typographic Pelican on a Bicycle — watch on VibeBench](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography/x-image-14c2e5fd92cb.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
 
 ---
-[Original post](https://x.com/chetaslua/status/2128800489404051899) by @chetaslua · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
+[Original post](https://x.com/chetaslua/status/2128800489404051899) by @chetaslua · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-prompt-typography)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

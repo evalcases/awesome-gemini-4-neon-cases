@@ -1,6 +1,6 @@
 # A Pixel Wizard's World
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/pixel-wizards-world
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pixel-wizards-world
 
 A Three.js pixel-art scene that resolves from an LED dot-matrix into a cherry-blossom forest and a stone bridge at night, where a wizard summons a glowing spectral bird made of particles.
 
@@ -14,13 +14,13 @@ A Three.js pixel-art scene that resolves from an LED dot-matrix into a cherry-bl
 
 ## Output
 
-[![A Pixel Wizard's World — watch on EvalCases](https://files.evalcases.com/cases/pixel-wizards-world/video-1-poster-a67d06bae863.jpg)](https://www.evalcases.com/cases/pixel-wizards-world)
+[![A Pixel Wizard's World — watch on VibeBench](https://files.evalcases.com/cases/pixel-wizards-world/video-1-poster-a67d06bae863.jpg)](https://www.evalcases.com/cases/pixel-wizards-world)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/pixel-wizards-world)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pixel-wizards-world)
 
 **Note:** Via @thtbee_ on X. Built in Antigravity from a set of reference images, with little written prompting; the images aren't included. Three passes to reach the final polish; used 39% of the 5-hour and 11% of the weekly limit. The author singles out the moment at 0:16.
 
 ---
-[Original post](https://x.com/thtbee_/status/2123279727935033355) by @thtbee_ · added to EvalCases on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/pixel-wizards-world)
+[Original post](https://x.com/thtbee_/status/2123279727935033355) by @thtbee_ · added to VibeBench on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/pixel-wizards-world)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

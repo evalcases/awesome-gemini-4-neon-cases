@@ -2,11 +2,11 @@
 
 > “Frontier-level intelligence with fast end-to-end task completion.” — [Google](https://x.com/GoogleAI/status/2123168242797809944)
 
-The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Gemini 4 Neon outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
 **Released:** 2026-11-18  
-**On EvalCases:** https://www.evalcases.com/models/gemini-4-neon
+**On VibeBench:** https://www.evalcases.com/models/gemini-4-neon
 
 ## Cases (19)
 
@@ -19,15 +19,15 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-character-reveal-motion-graphics"><img src="assets/thumbs/neon-character-reveal-motion-graphics.jpg" width="200" alt="Neon Character Reveal Motion Graphics"></a><br><a href="cases/neon-character-reveal-motion-graphics.md">Neon Character Reveal Motion Graphics</a> · 👍 1.9k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain"><img src="assets/thumbs/alexanderchen-gemini-4-neon-paper-terrain.jpg" width="200" alt="Gemini 4 Neon: Paper Terrain Historic Maps in 3D"></a><br><a href="cases/alexanderchen-gemini-4-neon-paper-terrain.md">Gemini 4 Neon: Paper Terrain Historic Maps in 3D</a> · 👍 481</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel"><img src="assets/thumbs/majidmanzarpour-gemini-4-neon-matrix-pixel.jpg" width="200" alt="Gemini 4 Neon Pixel-Art Matrix Helicopter Scene"></a><br><a href="cases/majidmanzarpour-gemini-4-neon-matrix-pixel.md">Gemini 4 Neon Pixel-Art Matrix Helicopter Scene</a> · 👍 315</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pixel-wizards-world"><img src="assets/thumbs/pixel-wizards-world.jpg" width="200" alt="A Pixel Wizard's World"></a><br><a href="cases/pixel-wizards-world.md">A Pixel Wizard's World</a> · 👍 613</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hms-meridian-sailing-ship"><img src="assets/thumbs/hms-meridian-sailing-ship.jpg" width="200" alt="HMS Meridian Interactive Sailing Ship"></a><br><a href="cases/hms-meridian-sailing-ship.md">HMS Meridian Interactive Sailing Ship</a> · 👍 574</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hms-meridian-sailing-ship"><img src="assets/thumbs/hms-meridian-sailing-ship.jpg" width="200" alt="HMS Meridian Interactive Sailing Ship"></a><br><a href="cases/hms-meridian-sailing-ship.md">HMS Meridian Interactive Sailing Ship</a> · 👍 574</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/outpost-kyber-tower-defense"><img src="assets/thumbs/outpost-kyber-tower-defense.jpg" width="200" alt="Outpost Kyber Tower Defense"></a><br><a href="cases/outpost-kyber-tower-defense.md">Outpost Kyber Tower Defense</a> · 👍 525</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/luminabench-gemini-4-neon-arena-f1-car"><img src="assets/thumbs/luminabench-gemini-4-neon-arena-f1-car.jpg" width="200" alt="Gemini 4 Neon Arena F1 Car, Maren M25"></a><br><a href="cases/luminabench-gemini-4-neon-arena-f1-car.md">Gemini 4 Neon Arena F1 Car, Maren M25</a> · 👍 508</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/iron-rotor-flight-combat-game"><img src="assets/thumbs/iron-rotor-flight-combat-game.jpg" width="200" alt="Iron Rotor 3D Flight Combat Game"></a><br><a href="cases/iron-rotor-flight-combat-game.md">Iron Rotor 3D Flight Combat Game</a> · 👍 462</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain"><img src="assets/thumbs/alexanderchen-gemini-4-neon-paper-terrain.jpg" width="200" alt="Gemini 4 Neon: Paper Terrain Historic Maps in 3D"></a><br><a href="cases/alexanderchen-gemini-4-neon-paper-terrain.md">Gemini 4 Neon: Paper Terrain Historic Maps in 3D</a> · 👍 445</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seaplane-sim-five-cameras"><img src="assets/thumbs/seaplane-sim-five-cameras.jpg" width="200" alt="Pacific Floatplane Seaplane Sim"></a><br><a href="cases/seaplane-sim-five-cameras.md">Pacific Floatplane Seaplane Sim</a> · 👍 419</td>
@@ -63,7 +63,7 @@ Gemini 4 Neon side by side with other models. Each comparison also appears in th
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

@@ -1,6 +1,6 @@
 # Neon Character Reveal Motion Graphics
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/neon-character-reveal-motion-graphics
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/neon-character-reveal-motion-graphics
 
 A 15-second code-generated motion-graphics trailer introducing a 3D anime streetwear character with kinetic typography, target-lock UI and fast cuts, made in pure JS without any external assets.
 
@@ -22,13 +22,13 @@ A 15-second code-generated motion-graphics trailer introducing a 3D anime street
 
 ## Output
 
-[![Neon Character Reveal Motion Graphics — watch on EvalCases](https://files.evalcases.com/cases/neon-character-reveal-motion-graphics/video-1-poster-f73f6627a73a.jpg)](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
+[![Neon Character Reveal Motion Graphics — watch on VibeBench](https://files.evalcases.com/cases/neon-character-reveal-motion-graphics/video-1-poster-f73f6627a73a.jpg)](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
 
 **Note:** Via @chetaslua on X. Pure JS code, not a single external asset. The author's reply credits the prompt to @Nexoxh (https://x.com/Nexoxh/status/2122963027976749188), originally written for a video model; the result titles the character NEON instead of AO.
 
 ---
-[Original post](https://x.com/chetaslua/status/2123219124260315301) by @chetaslua · added to EvalCases on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
+[Original post](https://x.com/chetaslua/status/2123219124260315301) by @chetaslua · added to VibeBench on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/neon-character-reveal-motion-graphics)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._
