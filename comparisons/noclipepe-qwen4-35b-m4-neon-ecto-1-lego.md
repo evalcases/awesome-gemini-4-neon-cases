@@ -9,7 +9,7 @@ noclipepe (@noclipepe) used the same prompt to rebuild Ghostbusters' Ecto-1 in L
 | Models | [Qwen4-35B-A3B](https://github.com/evalcases/awesome-qwen4-35b-a3b-cases) vs [MiniMax M4](https://github.com/evalcases/awesome-minimax-m4-cases) vs [Gemini 4 Neon](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@noclipepe](https://x.com/noclipepe) |
-| Original post | 62k views · 265 likes · 11 reposts · 169 bookmarks · 12 replies (as of 2026-12-08) |
+| Original post | 64k views · 270 likes · 12 reposts · 172 bookmarks · 12 replies (as of 2026-12-08) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ One two-word prompt, "build an engine," compared across Claude Fable 5.2, GPT-6.
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) vs [Gemini 4 Neon](../README.md) vs [Grok 4.7](https://www.evalcases.com/models/grok-4-7) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@kinderlayer](https://x.com/kinderlayer) |
-| Original post | 58k views · 121 likes · 7 reposts · 32 replies (as of 2026-12-07) |
+| Original post | 58k views · 121 likes · 7 reposts · 77 bookmarks · 32 replies (as of 2026-12-08) |
 
 ## Prompt
 
