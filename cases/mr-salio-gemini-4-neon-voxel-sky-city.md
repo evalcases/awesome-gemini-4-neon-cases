@@ -10,7 +10,7 @@ Gemini 4 Neon, routing on Arena, built a voxel sky city: a domed palace on a flo
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Voxel |
 | Author | [@Mr_Salio](https://x.com/Mr_Salio) |
-| Original post | 3.3k views · 68 likes · 2 reposts · 4 bookmarks · 3 replies (as of 2026-12-08) |
+| Original post | 3.3k views · 68 likes · 2 reposts · 4 bookmarks · 3 replies (as of 2026-12-09) |
 
 ## Output
 
