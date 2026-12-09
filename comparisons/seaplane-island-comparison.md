@@ -1,6 +1,6 @@
 # Seaplane Island — GLM-5.4 vs Gemini 4 Neon
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/seaplane-island-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/seaplane-island-comparison
 
 A one-shot low-poly seaplane flying over island waters — GLM-5.4's livelier ocean, lighthouse islet, and palm trees edge out Gemini 4 Neon's calmer scene.
 
@@ -14,9 +14,9 @@ A one-shot low-poly seaplane flying over island waters — GLM-5.4's livelier oc
 
 ## Side-by-side output
 
-[![Seaplane Island — GLM-5.4 vs Gemini 4 Neon — watch on VibeBench](https://files.evalcases.com/cases/seaplane-island-comparison/video-1-poster-ae480f2c433d.jpg)](https://www.evalcases.com/cases/seaplane-island-comparison)
+[![Seaplane Island — GLM-5.4 vs Gemini 4 Neon — watch on EvalCases](https://files.evalcases.com/cases/seaplane-island-comparison/video-1-poster-ae480f2c433d.jpg)](https://www.evalcases.com/cases/seaplane-island-comparison)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/seaplane-island-comparison)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seaplane-island-comparison)
 
 ## What the author said
 
@@ -27,6 +27,6 @@ A one-shot low-poly seaplane flying over island waters — GLM-5.4's livelier oc
 > I hope glm 5.5 to be better release next month
 
 ---
-[Original post](https://x.com/Mr_Salio/status/2124792127422959781) by @Mr_Salio · added to VibeBench on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/seaplane-island-comparison)
+[Original post](https://x.com/Mr_Salio/status/2124792127422959781) by @Mr_Salio · added to EvalCases on 2026-11-23 · [View on evalcases.com](https://www.evalcases.com/cases/seaplane-island-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

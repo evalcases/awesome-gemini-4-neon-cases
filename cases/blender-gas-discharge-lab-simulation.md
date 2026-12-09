@@ -1,6 +1,6 @@
 # Blender Gas Discharge Lab Simulation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation
 
 A photorealistic Blender lab scene of labeled gas discharge tubes and Bunsen burners glowing and flaring under cinematic lighting, modeled by the agent through Blender MCP.
 
@@ -14,13 +14,13 @@ A photorealistic Blender lab scene of labeled gas discharge tubes and Bunsen bur
 
 ## Output
 
-[![Blender Gas Discharge Lab Simulation — watch on VibeBench](https://files.evalcases.com/cases/blender-gas-discharge-lab-simulation/video-1-poster-832745fa8e00.jpg)](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
+[![Blender Gas Discharge Lab Simulation — watch on EvalCases](https://files.evalcases.com/cases/blender-gas-discharge-lab-simulation/video-1-poster-832745fa8e00.jpg)](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
 
 **Note:** Via @sundarpichai on X (Google launch post). Modeled in Antigravity via Blender MCP. The clip is an edited Google promo that ends on a Gemini 4 Neon title card.
 
 ---
-[Original post](https://x.com/sundarpichai/status/2123184309137965524) by @sundarpichai · added to VibeBench on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
+[Original post](https://x.com/sundarpichai/status/2123184309137965524) by @sundarpichai · added to EvalCases on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/blender-gas-discharge-lab-simulation)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

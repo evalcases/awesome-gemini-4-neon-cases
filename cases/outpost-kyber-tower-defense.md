@@ -1,6 +1,6 @@
 # Outpost Kyber Tower Defense
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/outpost-kyber-tower-defense
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/outpost-kyber-tower-defense
 
 A playable 3D sci-fi tower defense game: defend a shielded outpost core from waves of battle droids and a boss by placing shield walls, blaster turrets and pylons, while piloting a hero with force push and jet-pack dash.
 
@@ -22,6 +22,6 @@ A playable 3D sci-fi tower defense game: defend a shielded outpost core from wav
 **Note:** Via @DeryaTR_ on X. Built in about 20 minutes using 2% of a 5-hour usage limit; three waves. The author plans to add more levels, so the live demo may change over time.
 
 ---
-[Original post](https://x.com/DeryaTR_/status/2123276863481254210) by @DeryaTR_ · added to VibeBench on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/outpost-kyber-tower-defense)
+[Original post](https://x.com/DeryaTR_/status/2123276863481254210) by @DeryaTR_ · added to EvalCases on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/outpost-kyber-tower-defense)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

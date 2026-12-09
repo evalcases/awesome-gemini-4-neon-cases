@@ -1,6 +1,6 @@
 # Gemini 4 Neon Pixel-Art Matrix Helicopter Scene
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel
 
 majidmanzarpour used Gemini 4 Neon at the xhigh tier to generate a pure-code pixel-art cinematic of the Morpheus and Neo helicopter scene from The Matrix, and published the full prompt in a follow-up.
 
@@ -84,13 +84,13 @@ Assume the user prompt is short and casual. Before writing any rendering code, w
 
 ## Output
 
-[![Gemini 4 Neon Pixel-Art Matrix Helicopter Scene — watch on VibeBench](https://files.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel/x-image-1853bc425f30.jpg)](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
+[![Gemini 4 Neon Pixel-Art Matrix Helicopter Scene — watch on EvalCases](https://files.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel/x-image-1853bc425f30.jpg)](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
 
 **Note:** 作者写了 xhigh 档位。
 
 ---
-[Original post](https://x.com/majidmanzarpour/status/2129300901936746853) by @majidmanzarpour · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
+[Original post](https://x.com/majidmanzarpour/status/2129300901936746853) by @majidmanzarpour · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/majidmanzarpour-gemini-4-neon-matrix-pixel)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

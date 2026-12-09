@@ -1,6 +1,6 @@
 # Gemini 4 Neon and Blender Pelican Bicycle Short
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short
 
 Chetaslua used Gemini 4 Neon with code and Blender to remake a pelican-on-a-bicycle short, riding from a dusk coastal path through a daytime market to a night harbor.
 
@@ -14,13 +14,13 @@ Chetaslua used Gemini 4 Neon with code and Blender to remake a pelican-on-a-bicy
 
 ## Output
 
-[![Gemini 4 Neon and Blender Pelican Bicycle Short — watch on VibeBench](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short/x-image-7a011371efb4.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
+[![Gemini 4 Neon and Blender Pelican Bicycle Short — watch on EvalCases](https://files.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short/x-image-7a011371efb4.jpg)](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
 
 **Note:** Author says this is a remake after Google Developers liked the earlier video; rendered on Higgsfield GPUs.
 
 ---
-[Original post](https://x.com/chetaslua/status/2128856821624611184) by @chetaslua · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
+[Original post](https://x.com/chetaslua/status/2128856821624611184) by @chetaslua · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/chetaslua-gemini-4-neon-pelican-blender-short)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

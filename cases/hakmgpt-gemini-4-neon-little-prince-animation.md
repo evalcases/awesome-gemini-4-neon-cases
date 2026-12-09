@@ -1,6 +1,6 @@
 # Gemini 4 Neon Little Prince Style Animation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation
 
 A Gemini 4 Neon Arena output, posted by Hakm, tells a Little Prince-style story: the boy and the rose on a tiny planet, a businessman on a gray world, and a meeting with a fox in a wheat field.
 
@@ -13,11 +13,11 @@ A Gemini 4 Neon Arena output, posted by Hakm, tells a Little Prince-style story:
 
 ## Output
 
-[![Gemini 4 Neon Little Prince Style Animation — watch on VibeBench](../assets/hakmgpt-gemini-4-neon-little-prince-animation.jpg)](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
+[![Gemini 4 Neon Little Prince Style Animation — watch on EvalCases](../assets/hakmgpt-gemini-4-neon-little-prince-animation.jpg)](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
 
 ---
-[Original post](https://x.com/hakmgpt/status/2128867581834449406) by @hakmgpt · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
+[Original post](https://x.com/hakmgpt/status/2128867581834449406) by @hakmgpt · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

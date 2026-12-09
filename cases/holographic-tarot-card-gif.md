@@ -1,6 +1,6 @@
 # Holographic Tarot Card GIF
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/holographic-tarot-card-gif
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/holographic-tarot-card-gif
 
 Python (OpenCV/NumPy/Pillow) pipeline that turns a flat illustration into a seamlessly looping 3D floating holographic trading-card GIF with card thickness, angle-dependent rainbow foil, sweeping glare and star glints.
 
@@ -47,21 +47,21 @@ Python (OpenCV/NumPy/Pillow) pipeline that turns a flat illustration into a seam
 
 ## Output
 
-[![Holographic Tarot Card GIF — watch on VibeBench](https://files.evalcases.com/cases/holographic-tarot-card-gif/video-1-poster-6765b3cbc82c.jpg)](https://www.evalcases.com/cases/holographic-tarot-card-gif)
+[![Holographic Tarot Card GIF — watch on EvalCases](https://files.evalcases.com/cases/holographic-tarot-card-gif/video-1-poster-6765b3cbc82c.jpg)](https://www.evalcases.com/cases/holographic-tarot-card-gif)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/holographic-tarot-card-gif)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/holographic-tarot-card-gif)
 
-[![Holographic Tarot Card GIF — watch on VibeBench](https://files.evalcases.com/cases/holographic-tarot-card-gif/video-2-poster-462a70138c39.jpg)](https://www.evalcases.com/cases/holographic-tarot-card-gif)
+[![Holographic Tarot Card GIF — watch on EvalCases](https://files.evalcases.com/cases/holographic-tarot-card-gif/video-2-poster-462a70138c39.jpg)](https://www.evalcases.com/cases/holographic-tarot-card-gif)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/holographic-tarot-card-gif)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/holographic-tarot-card-gif)
 
-[![Holographic Tarot Card GIF — watch on VibeBench](https://files.evalcases.com/cases/holographic-tarot-card-gif/video-3-poster-580891b9cbd3.jpg)](https://www.evalcases.com/cases/holographic-tarot-card-gif)
+[![Holographic Tarot Card GIF — watch on EvalCases](https://files.evalcases.com/cases/holographic-tarot-card-gif/video-3-poster-580891b9cbd3.jpg)](https://www.evalcases.com/cases/holographic-tarot-card-gif)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/holographic-tarot-card-gif)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/holographic-tarot-card-gif)
 
 **Note:** Via @aiiii498 on X. Made in the Gemini web app: the model wrote and ran Python on an uploaded illustration (not included) and exported the GIF; three cards shown. Prompt posted in a reply.
 
 ---
-[Original post](https://x.com/aiiii498/status/2123324330172129294) by @aiiii498 · added to VibeBench on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/holographic-tarot-card-gif)
+[Original post](https://x.com/aiiii498/status/2123324330172129294) by @aiiii498 · added to EvalCases on 2026-11-19 · [View on evalcases.com](https://www.evalcases.com/cases/holographic-tarot-card-gif)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

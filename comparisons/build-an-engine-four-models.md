@@ -1,6 +1,6 @@
 # Build an Engine: Four-Model Comparison
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/build-an-engine-four-models
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/build-an-engine-four-models
 
 One two-word prompt, "build an engine," compared across Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon, and Grok 4.7 in a single video by @kinderlayer. The post does not label which pane is which.
 
@@ -19,9 +19,9 @@ build an engine
 
 ## Side-by-side output
 
-[![Build an Engine: Four-Model Comparison — watch on VibeBench](https://files.evalcases.com/cases/build-an-engine-four-models/video-1-poster-de49c79e281f.jpg)](https://www.evalcases.com/cases/build-an-engine-four-models)
+[![Build an Engine: Four-Model Comparison — watch on EvalCases](https://files.evalcases.com/cases/build-an-engine-four-models/video-1-poster-de49c79e281f.jpg)](https://www.evalcases.com/cases/build-an-engine-four-models)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/build-an-engine-four-models)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/build-an-engine-four-models)
 
 ## What the author said
 
@@ -36,6 +36,6 @@ build an engine
 > which engine would you actually put in a car?
 
 ---
-[Original post](https://x.com/kinderlayer/status/2126996434817781889) by @kinderlayer · added to VibeBench on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/build-an-engine-four-models)
+[Original post](https://x.com/kinderlayer/status/2126996434817781889) by @kinderlayer · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/build-an-engine-four-models)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._

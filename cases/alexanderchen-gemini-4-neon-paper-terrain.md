@@ -1,6 +1,6 @@
 # Gemini 4 Neon: Paper Terrain Historic Maps in 3D
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain
 
 alexanderchen used Gemini 4 Neon in Antigravity to build Paper Terrain, which raises public-domain historic maps into 3D terrain you can explore, and shared a live demo, an open-source repo, and an agent skill for adding new places.
 
@@ -13,13 +13,13 @@ alexanderchen used Gemini 4 Neon in Antigravity to build Paper Terrain, which ra
 
 ## Output
 
-[![Gemini 4 Neon: Paper Terrain Historic Maps in 3D — watch on VibeBench](https://files.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain/x-image-d142bf896f5a.jpg)](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
+[![Gemini 4 Neon: Paper Terrain Historic Maps in 3D — watch on EvalCases](https://files.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain/x-image-d142bf896f5a.jpg)](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
 
 **Note:** Author says the project was made in Antigravity with Gemini 4 Neon, using public USGS elevation and historic map imagery.
 
 ---
-[Original post](https://x.com/alexanderchen/status/2129070614455501184) by @alexanderchen · added to VibeBench on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
+[Original post](https://x.com/alexanderchen/status/2129070614455501184) by @alexanderchen · added to EvalCases on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/alexanderchen-gemini-4-neon-paper-terrain)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gemini-4-neon-cases/issues/new)._
