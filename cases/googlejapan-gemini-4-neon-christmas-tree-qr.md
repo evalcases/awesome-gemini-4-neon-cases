@@ -9,7 +9,7 @@ Google Japan used Gemini 4 Neon to build a Christmas tree out of letters and sym
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@googlejapan](https://x.com/googlejapan) |
-| Original post | 56k views · 268 likes · 35 reposts · 50 bookmarks · 7 replies (as of 2026-12-08) |
+| Original post | 57k views · 270 likes · 35 reposts · 50 bookmarks · 7 replies (as of 2026-12-09) |
 
 ## Output
 

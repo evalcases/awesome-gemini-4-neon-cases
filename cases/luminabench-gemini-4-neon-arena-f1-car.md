@@ -9,7 +9,7 @@ LuminaBench shows a Gemini 4 Neon routing result in Arena: a studio turntable of
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@LuminaBench](https://x.com/LuminaBench) |
-| Original post | 36k views · 503 likes · 18 reposts · 56 bookmarks · 43 replies (as of 2026-12-08) |
+| Original post | 36k views · 503 likes · 18 reposts · 56 bookmarks · 43 replies (as of 2026-12-09) |
 
 ## Output
 

@@ -9,7 +9,7 @@ FiniYang 把同一题分别交给 GPT-6.2 Astra 和 Gemini 4 Neon，做成上下
 | Models | [GPT-6.2 Astra](https://github.com/evalcases/awesome-gpt-6-2-astra-cases) vs [Gemini 4 Neon](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@FiniYang](https://x.com/FiniYang) |
-| Original post | 5.8k views · 29 likes · 2 reposts · 16 bookmarks · 11 replies (as of 2026-12-08) |
+| Original post | 5.9k views · 29 likes · 2 reposts · 16 bookmarks · 11 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 
