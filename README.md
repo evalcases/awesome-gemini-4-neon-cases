@@ -7,7 +7,7 @@
 The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** Google  
-**Released:** 2026-11-18  
+**Released:** 2026-11-17  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-neon
 
 ## Cases (24)
