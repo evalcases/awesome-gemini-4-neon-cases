@@ -10,7 +10,7 @@ chetaslua had Gemini 4 Neon write Blender code for a 3D stickman fight, run on e
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 17k views · 234 likes · 11 reposts · 74 bookmarks · 28 replies (as of 2026-12-08) |
+| Original post | 18k views · 238 likes · 12 reposts · 75 bookmarks · 28 replies (as of 2026-12-11) |
 
 ## Output
 
