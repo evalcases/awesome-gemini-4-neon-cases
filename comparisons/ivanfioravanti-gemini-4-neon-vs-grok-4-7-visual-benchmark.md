@@ -9,7 +9,7 @@ ivanfioravanti shows a split-screen visual coding benchmark, with Neon 4 High on
 | Models | [Gemini 4 Neon](../README.md) vs [Grok 4.7](https://www.evalcases.com/models/grok-4-7) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@ivanfioravanti](https://x.com/ivanfioravanti) |
-| Original post | 6.7k views · 40 likes · 17 reposts · 6 bookmarks · 21 replies (as of 2026-12-09) |
+| Original post | 7.1k views · 41 likes · 0 reposts · 6 bookmarks · 21 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 
