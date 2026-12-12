@@ -10,7 +10,7 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 **Released:** 2026-11-17  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-neon
 
-## Cases (29)
+## Cases (26)
 
 <table>
 <tr>
@@ -45,17 +45,12 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation"><img src="assets/thumbs/hakmgpt-gemini-4-neon-little-prince-animation.jpg" width="200" alt="Gemini 4 Neon Little Prince Style Animation"></a><br><a href="cases/hakmgpt-gemini-4-neon-little-prince-animation.md">Gemini 4 Neon Little Prince Style Animation</a> · 👍 173</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/da7-tech-gemini-4-neon-734323"><img src="assets/thumbs/da7-tech-gemini-4-neon-734323.jpg" width="200" alt="Gemini 4 Neon: Why Devin Bots Matter I've used Devin Bots since day one, an"></a><br><a href="cases/da7-tech-gemini-4-neon-734323.md">Gemini 4 Neon: Why Devin Bots Matter I've used Devin Bots since day one, an</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-1950s-short-film"><img src="assets/thumbs/neon-1950s-short-film.jpg" width="200" alt="Neon 1950s-Style Short Film"></a><br><a href="cases/neon-1950s-short-film.md">Neon 1950s-Style Short Film</a> · 👍 154</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sashakingai-gemini-4-neon-504125"><img src="assets/thumbs/sashakingai-gemini-4-neon-504125.jpg" width="200" alt="Gemini 4 Neon: This is f*cking insane. Google just pushed Gemini 4 Neon int"></a><br><a href="cases/sashakingai-gemini-4-neon-504125.md">Gemini 4 Neon: This is f*cking insane. Google just pushed Gemini 4 Neon int</a> · 👍 37</td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-realtime-3d-meadow"><img src="assets/thumbs/mr-salio-gemini-4-neon-realtime-3d-meadow.jpg" width="200" alt="Gemini 4 Neon Real-Time 3D Daisy Meadow"></a><br><a href="cases/mr-salio-gemini-4-neon-realtime-3d-meadow.md">Gemini 4 Neon Real-Time 3D Daisy Meadow</a> · 👍 87</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-voxel-sky-city"><img src="assets/thumbs/mr-salio-gemini-4-neon-voxel-sky-city.jpg" width="200" alt="Gemini 4 Neon Voxel Sky City"></a><br><a href="cases/mr-salio-gemini-4-neon-voxel-sky-city.md">Gemini 4 Neon Voxel Sky City</a> · 👍 68</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/astronaut-1216-gemini-4-neon-885649"><img src="assets/thumbs/astronaut-1216-gemini-4-neon-885649.jpg" width="200" alt="Gemini 4 Neon: 我真的很难相信，这个全网爆火100w人看过的游戏，竟然全是由AI做出来的，我试玩了一下午，根本停不下来 os：你也过不了"></a><br><a href="cases/astronaut-1216-gemini-4-neon-885649.md">Gemini 4 Neon: 我真的很难相信，这个全网爆火100w人看过的游戏，竟然全是由AI做出来的，我试玩了一下午，根本停不下来 os：你也过不了</a> · 👍 33</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/f1-car-inspection-destruction-lab"><img src="assets/thumbs/f1-car-inspection-destruction-lab.jpg" width="200" alt="F1 Car Inspection and Destruction Lab"></a><br><a href="cases/f1-car-inspection-destruction-lab.md">F1 Car Inspection and Destruction Lab</a> · 👍 41</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/f1-car-inspection-destruction-lab"><img src="assets/thumbs/f1-car-inspection-destruction-lab.jpg" width="200" alt="F1 Car Inspection and Destruction Lab"></a><br><a href="cases/f1-car-inspection-destruction-lab.md">F1 Car Inspection and Destruction Lab</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oleisgen-gemini-4-neon-semiconductor-cleanroom"><img src="assets/thumbs/oleisgen-gemini-4-neon-semiconductor-cleanroom.jpg" width="200" alt="Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot"></a><br><a href="cases/oleisgen-gemini-4-neon-semiconductor-cleanroom.md">Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot</a> · 👍 33</td>
 </tr>
 </table>
@@ -81,10 +76,10 @@ Gemini 4 Neon side by side with other models. Each comparison also appears in th
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seaplane-island-comparison"><img src="assets/thumbs/seaplane-island-comparison.jpg" width="200" alt="Seaplane Island — GLM-5.4 vs Gemini 4 Neon"></a><br><a href="comparisons/seaplane-island-comparison.md">Seaplane Island — GLM-5.4 vs Gemini 4 Neon</a> · 👍 134</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vorpal-onchain-gemini-4-neon-claude-opus-5-5-2130221535545692356"><img src="assets/thumbs/vorpal-onchain-gemini-4-neon-claude-opus-5-5-2130221535545692356.jpg" width="200" alt="Gemini 4 Neon vs Opus 5.5: My regret is going for the Ultra Gemini sub"></a><br><a href="comparisons/vorpal-onchain-gemini-4-neon-claude-opus-5-5-2130221535545692356.md">Gemini 4 Neon vs Opus 5.5: My regret is going for the Ultra Gemini sub</a> · 👍 66</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/finiyang-astra-vs-neon-bianjing-rainbow-bridge"><img src="assets/thumbs/finiyang-astra-vs-neon-bianjing-rainbow-bridge.jpg" width="200" alt="GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨"></a><br><a href="comparisons/finiyang-astra-vs-neon-bianjing-rainbow-bridge.md">GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-stickman-fight"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-stickman-fight.jpg" width="200" alt="Stickman Fight: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-stickman-fight.md">Stickman Fight: MiniMax M4 vs Gemini 4 Neon</a> · 👍 42</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 41</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 41</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-stickman-fight"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-stickman-fight.jpg" width="200" alt="Stickman Fight: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-stickman-fight.md">Stickman Fight: MiniMax M4 vs Gemini 4 Neon</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/starry-night-mashup-drawing"><img src="assets/thumbs/starry-night-mashup-drawing.jpg" width="200" alt="Starry Night Mashup Drawing"></a><br><a href="comparisons/starry-night-mashup-drawing.md">Starry Night Mashup Drawing</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 14</td>
 </tr>
