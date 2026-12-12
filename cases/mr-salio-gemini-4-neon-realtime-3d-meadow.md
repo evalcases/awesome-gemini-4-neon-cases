@@ -9,7 +9,7 @@ Mr_Salio's first Arena output from Gemini 4 Neon is a real-time 3D environment: 
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Mr_Salio](https://x.com/Mr_Salio) |
-| Original post | 6.8k views · 87 likes · 3 reposts · 11 bookmarks · 4 replies (as of 2026-12-11) |
+| Original post | 6.8k views · 87 likes · 3 reposts · 11 bookmarks · 4 replies (as of 2026-12-12) |
 
 ## Output
 

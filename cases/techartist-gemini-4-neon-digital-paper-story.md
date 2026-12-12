@@ -10,7 +10,7 @@ techartist_ shares a story told in 3D and digital paper without using text, buil
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@techartist_](https://x.com/techartist_) |
-| Original post | 16k views · 293 likes · 20 reposts · 234 bookmarks · 26 replies (as of 2026-12-11) |
+| Original post | 16k views · 293 likes · 20 reposts · 235 bookmarks · 26 replies (as of 2026-12-12) |
 
 ## Output
 
