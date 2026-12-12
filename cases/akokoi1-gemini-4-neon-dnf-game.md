@@ -9,7 +9,7 @@
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@akokoi1](https://x.com/akokoi1) |
-| Original post | 44k views · 268 likes · 27 reposts · 212 bookmarks · 46 replies (as of 2026-12-11) |
+| Original post | 70k views · 291 likes · 27 reposts · 224 bookmarks · 45 replies (as of 2026-12-12) |
 
 ## Prompt
 
