@@ -10,7 +10,7 @@ OLeisgen had Gemini 4 Neon write a Python/Blender pipeline for a semiconductor c
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@OLeisgen](https://x.com/OLeisgen) |
-| Original post | 17k views · 33 likes · 1 reposts · 4 bookmarks · 0 replies (as of 2026-12-11) |
+| Original post | 17k views · 32 likes · 1 reposts · 4 bookmarks · 0 replies (as of 2026-12-12) |
 
 ## Output
 
