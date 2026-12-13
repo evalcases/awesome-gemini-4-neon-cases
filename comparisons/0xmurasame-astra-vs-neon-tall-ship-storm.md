@@ -9,7 +9,7 @@
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Gemini 4 Neon](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@0xmurasame](https://x.com/0xmurasame) |
-| Original post | 6.8k views · 34 likes · 2 reposts · 28 bookmarks · 6 replies (as of 2026-12-12) |
+| Original post | 8.9k views · 38 likes · 2 reposts · 30 bookmarks · 6 replies (as of 2026-12-13) |
 
 ## Side-by-side output
 
