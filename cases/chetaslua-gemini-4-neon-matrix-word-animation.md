@@ -9,7 +9,7 @@ Chetaslua used Gemini 4 Neon to make a 64-second pure code animation where the M
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 563k views · 6.8k likes · 869 reposts · 4k bookmarks · 254 replies (as of 2026-12-13) |
+| Original post | 565k views · 6.8k likes · 870 reposts · 3.9k bookmarks · 255 replies (as of 2026-12-14) |
 
 ## Output
 
