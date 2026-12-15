@@ -9,7 +9,7 @@ noukin_AIgori shows Gemini 4 Neon with T3Code automatically splitting a complex 
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@noukin_AIgori](https://x.com/noukin_AIgori) |
-| Original post | 15k views · 123 likes · 3 reposts · 106 bookmarks · 15 replies (as of 2026-12-14) |
+| Original post | 15k views · 123 likes · 3 reposts · 105 bookmarks · 15 replies (as of 2026-12-15) |
 
 ## Output
 
