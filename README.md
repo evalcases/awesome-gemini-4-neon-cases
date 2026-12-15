@@ -56,7 +56,7 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 </tr>
 </table>
 
-## Comparisons (16)
+## Comparisons (17)
 
 Gemini 4 Neon side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -75,14 +75,17 @@ Gemini 4 Neon side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seaplane-island-comparison"><img src="assets/thumbs/seaplane-island-comparison.jpg" width="200" alt="Seaplane Island — GLM-5.4 vs Gemini 4 Neon"></a><br><a href="comparisons/seaplane-island-comparison.md">Seaplane Island — GLM-5.4 vs Gemini 4 Neon</a> · 👍 134</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cyberpunk-driving-sim-deepseek-vs-gemini-comparison"><img src="assets/thumbs/cyberpunk-driving-sim-deepseek-vs-gemini-comparison.jpg" width="200" alt="Cyberpunk driving simulation, DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon"></a><br><a href="comparisons/cyberpunk-driving-sim-deepseek-vs-gemini-comparison.md">Cyberpunk driving simulation, DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon</a> · 👍 104</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vorpal-onchain-gemini-4-neon-claude-opus-5-5-2130221535545692356"><img src="assets/thumbs/vorpal-onchain-gemini-4-neon-claude-opus-5-5-2130221535545692356.jpg" width="200" alt="Gemini 4 Neon vs Opus 5.5: My regret is going for the Ultra Gemini sub"></a><br><a href="comparisons/vorpal-onchain-gemini-4-neon-claude-opus-5-5-2130221535545692356.md">Gemini 4 Neon vs Opus 5.5: My regret is going for the Ultra Gemini sub</a> · 👍 66</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xmurasame-astra-vs-neon-tall-ship-storm"><img src="assets/thumbs/0xmurasame-astra-vs-neon-tall-ship-storm.jpg" width="200" alt="Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm"></a><br><a href="comparisons/0xmurasame-astra-vs-neon-tall-ship-storm.md">Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm</a> · 👍 38</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/finiyang-astra-vs-neon-bianjing-rainbow-bridge"><img src="assets/thumbs/finiyang-astra-vs-neon-bianjing-rainbow-bridge.jpg" width="200" alt="GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨"></a><br><a href="comparisons/finiyang-astra-vs-neon-bianjing-rainbow-bridge.md">GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨</a> · 👍 29</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/finiyang-astra-vs-neon-bianjing-rainbow-bridge"><img src="assets/thumbs/finiyang-astra-vs-neon-bianjing-rainbow-bridge.jpg" width="200" alt="GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨"></a><br><a href="comparisons/finiyang-astra-vs-neon-bianjing-rainbow-bridge.md">GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 42</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-stickman-fight"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-stickman-fight.jpg" width="200" alt="Stickman Fight: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-stickman-fight.md">Stickman Fight: MiniMax M4 vs Gemini 4 Neon</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/starry-night-mashup-drawing"><img src="assets/thumbs/starry-night-mashup-drawing.jpg" width="200" alt="Starry Night Mashup Drawing"></a><br><a href="comparisons/starry-night-mashup-drawing.md">Starry Night Mashup Drawing</a> · 👍 41</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 14</td>
 </tr>
 </table>
