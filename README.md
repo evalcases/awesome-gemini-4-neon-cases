@@ -10,7 +10,7 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 **Released:** 2026-11-17  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-neon
 
-## Cases (26)
+## Cases (27)
 
 <table>
 <tr>
@@ -46,10 +46,11 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hakmgpt-gemini-4-neon-little-prince-animation"><img src="assets/thumbs/hakmgpt-gemini-4-neon-little-prince-animation.jpg" width="200" alt="Gemini 4 Neon Little Prince Style Animation"></a><br><a href="cases/hakmgpt-gemini-4-neon-little-prince-animation.md">Gemini 4 Neon Little Prince Style Animation</a> · 👍 173</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-1950s-short-film"><img src="assets/thumbs/neon-1950s-short-film.jpg" width="200" alt="Neon 1950s-Style Short Film"></a><br><a href="cases/neon-1950s-short-film.md">Neon 1950s-Style Short Film</a> · 👍 154</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/persian-air-fryer-product-page"><img src="assets/thumbs/persian-air-fryer-product-page.jpg" width="200" alt="Persian product page for an air fryer with interactive feature sections"></a><br><a href="cases/persian-air-fryer-product-page.md">Persian product page for an air fryer with interactive feature sections</a> · 👍 74</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-realtime-3d-meadow"><img src="assets/thumbs/mr-salio-gemini-4-neon-realtime-3d-meadow.jpg" width="200" alt="Gemini 4 Neon Real-Time 3D Daisy Meadow"></a><br><a href="cases/mr-salio-gemini-4-neon-realtime-3d-meadow.md">Gemini 4 Neon Real-Time 3D Daisy Meadow</a> · 👍 87</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-voxel-sky-city"><img src="assets/thumbs/mr-salio-gemini-4-neon-voxel-sky-city.jpg" width="200" alt="Gemini 4 Neon Voxel Sky City"></a><br><a href="cases/mr-salio-gemini-4-neon-voxel-sky-city.md">Gemini 4 Neon Voxel Sky City</a> · 👍 68</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-voxel-sky-city"><img src="assets/thumbs/mr-salio-gemini-4-neon-voxel-sky-city.jpg" width="200" alt="Gemini 4 Neon Voxel Sky City"></a><br><a href="cases/mr-salio-gemini-4-neon-voxel-sky-city.md">Gemini 4 Neon Voxel Sky City</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/f1-car-inspection-destruction-lab"><img src="assets/thumbs/f1-car-inspection-destruction-lab.jpg" width="200" alt="F1 Car Inspection and Destruction Lab"></a><br><a href="cases/f1-car-inspection-destruction-lab.md">F1 Car Inspection and Destruction Lab</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oleisgen-gemini-4-neon-semiconductor-cleanroom"><img src="assets/thumbs/oleisgen-gemini-4-neon-semiconductor-cleanroom.jpg" width="200" alt="Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot"></a><br><a href="cases/oleisgen-gemini-4-neon-semiconductor-cleanroom.md">Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot</a> · 👍 32</td>
 </tr>
