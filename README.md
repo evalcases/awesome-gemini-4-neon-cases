@@ -56,7 +56,7 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 </tr>
 </table>
 
-## Comparisons (19)
+## Comparisons (20)
 
 Gemini 4 Neon side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -81,11 +81,12 @@ Gemini 4 Neon side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xmurasame-astra-vs-neon-tall-ship-storm"><img src="assets/thumbs/0xmurasame-astra-vs-neon-tall-ship-storm.jpg" width="200" alt="Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm"></a><br><a href="comparisons/0xmurasame-astra-vs-neon-tall-ship-storm.md">Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm</a> · 👍 38</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/low-poly-landscape-deepseek-vs-neon-levels-comparison"><img src="assets/thumbs/low-poly-landscape-deepseek-vs-neon-levels-comparison.jpg" width="200" alt="Low-Poly Landscape Scene: DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon at Three Reasoning Levels"></a><br><a href="comparisons/low-poly-landscape-deepseek-vs-neon-levels-comparison.md">Low-Poly Landscape Scene: DeepSeek V4.1 Flash 1214 vs Gemini 4 Neon at Three Reasoning Levels</a> · 👍 61</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/finiyang-astra-vs-neon-bianjing-rainbow-bridge"><img src="assets/thumbs/finiyang-astra-vs-neon-bianjing-rainbow-bridge.jpg" width="200" alt="GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨"></a><br><a href="comparisons/finiyang-astra-vs-neon-bianjing-rainbow-bridge.md">GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨</a> · 👍 29</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 42</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-stickman-fight"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-stickman-fight.jpg" width="200" alt="Stickman Fight: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-stickman-fight.md">Stickman Fight: MiniMax M4 vs Gemini 4 Neon</a> · 👍 41</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-stickman-fight"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-stickman-fight.jpg" width="200" alt="Stickman Fight: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-stickman-fight.md">Stickman Fight: MiniMax M4 vs Gemini 4 Neon</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/starry-night-mashup-drawing"><img src="assets/thumbs/starry-night-mashup-drawing.jpg" width="200" alt="Starry Night Mashup Drawing"></a><br><a href="comparisons/starry-night-mashup-drawing.md">Starry Night Mashup Drawing</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 13</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cruisin-california-webgpu-driving-game-neon-vs-astra"><img src="assets/thumbs/cruisin-california-webgpu-driving-game-neon-vs-astra.jpg" width="200" alt="Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3"></a><br><a href="comparisons/cruisin-california-webgpu-driving-game-neon-vs-astra.md">Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3</a> · 👍 7</td>
