@@ -10,7 +10,7 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 **Released:** 2026-11-17  
 **On EvalCases:** https://www.evalcases.com/models/gemini-4-neon
 
-## Cases (27)
+## Cases (26)
 
 <table>
 <tr>
@@ -51,7 +51,6 @@ The best real-world Gemini 4 Neon outputs people posted, picked by [EvalCases](h
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-voxel-sky-city"><img src="assets/thumbs/mr-salio-gemini-4-neon-voxel-sky-city.jpg" width="200" alt="Gemini 4 Neon Voxel Sky City"></a><br><a href="cases/mr-salio-gemini-4-neon-voxel-sky-city.md">Gemini 4 Neon Voxel Sky City</a> · 👍 68</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/f1-car-inspection-destruction-lab"><img src="assets/thumbs/f1-car-inspection-destruction-lab.jpg" width="200" alt="F1 Car Inspection and Destruction Lab"></a><br><a href="cases/f1-car-inspection-destruction-lab.md">F1 Car Inspection and Destruction Lab</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oleisgen-gemini-4-neon-semiconductor-cleanroom"><img src="assets/thumbs/oleisgen-gemini-4-neon-semiconductor-cleanroom.jpg" width="200" alt="Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot"></a><br><a href="cases/oleisgen-gemini-4-neon-semiconductor-cleanroom.md">Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot</a> · 👍 32</td>
 </tr>
 </table>
@@ -95,7 +94,7 @@ Gemini 4 Neon side by side with other models. Each comparison also appears in th
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
 
 ## Credit and removal
 
