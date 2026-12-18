@@ -9,7 +9,7 @@ A 2x2 comparison of the same prompt for a live 3D gothic castle throne room with
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Grok 4.7](https://github.com/evalcases/awesome-grok-4-7-cases) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Gemini 4 Neon](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@0xmurasame](https://x.com/0xmurasame) |
-| Original post | 2.3k views · 51 likes · 8 reposts · 20 bookmarks · 1 replies (as of 2026-12-17) |
+| Original post | 3.5k views · 59 likes · 8 reposts · 24 bookmarks · 1 replies (as of 2026-12-18) |
 
 ## Side-by-side output
 
