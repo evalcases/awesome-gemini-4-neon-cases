@@ -12,6 +12,12 @@ An interactive 3D frigate under full sail on a realistic open ocean, with clean 
 | Author | [@abhinavflac](https://x.com/abhinavflac) |
 | Original post | 41k views · 574 likes · 30 reposts · 33 replies (as of 2026-12-07) |
 
+## Prompt
+
+```text
+create an interactive 3d historical sailing ship in the open sea that can be explored in a browser. focus on an exceptionally detailed ship, with realistic wooden construction, sails, masts, rigging and deck details. pay particular attention to the ocean's realism, including waves, water reflections, sunlight, and the ship's interaction with the water. this is a benchmark, so push the visual quality and realism as far as possible.
+```
+
 ## Output
 
 [![HMS Meridian Interactive Sailing Ship — watch on EvalCases](https://files.evalcases.com/cases/hms-meridian-sailing-ship/video-1-poster-18189a279c9e.jpg)](https://www.evalcases.com/cases/hms-meridian-sailing-ship)
