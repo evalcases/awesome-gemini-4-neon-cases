@@ -9,7 +9,7 @@ alexanderchen used Gemini 4 Neon in Antigravity to build Paper Terrain, which ra
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@alexanderchen](https://x.com/alexanderchen) |
-| Original post | 40k views · 503 likes · 51 reposts · 491 bookmarks · 13 replies (as of 2026-12-17) |
+| Original post | 40k views · 502 likes · 51 reposts · 489 bookmarks · 13 replies (as of 2026-12-18) |
 
 ## Output
 
