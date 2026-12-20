@@ -9,7 +9,7 @@ A 2x2 grid of the same low-poly landscape scene with trees, a pond and bicycles:
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [Gemini 4 Neon](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@SahilPanhotra](https://x.com/SahilPanhotra) |
-| Original post | 17k views · 162 likes · 8 reposts · 36 bookmarks · 44 replies (as of 2026-12-20) |
+| Original post | 18k views · 162 likes · 8 reposts · 36 bookmarks · 44 replies (as of 2026-12-20) |
 
 ## Side-by-side output
 
