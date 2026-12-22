@@ -9,7 +9,7 @@ Turntable views of anime 3D character models refined from Tripo base models: a f
 | Models | [Gemini 4 Neon](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@huang18825](https://x.com/huang18825) |
-| Original post | 21k views · 198 likes · 10 reposts · 255 bookmarks · 23 replies (as of 2026-12-21) |
+| Original post | 21k views · 198 likes · 10 reposts · 255 bookmarks · 23 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 
