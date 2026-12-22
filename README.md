@@ -91,7 +91,7 @@ Gemini 4 Neon side by side with other models. Each comparison also appears in th
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 13</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cruisin-california-webgpu-driving-game-neon-vs-astra"><img src="assets/thumbs/cruisin-california-webgpu-driving-game-neon-vs-astra.jpg" width="200" alt="Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3"></a><br><a href="comparisons/cruisin-california-webgpu-driving-game-neon-vs-astra.md">Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3</a> · 👍 8</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cruisin-california-webgpu-driving-game-neon-vs-astra"><img src="assets/thumbs/cruisin-california-webgpu-driving-game-neon-vs-astra.jpg" width="200" alt="Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3"></a><br><a href="comparisons/cruisin-california-webgpu-driving-game-neon-vs-astra.md">Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3</a> · 👍 9</td>
 </tr>
 </table>
 
