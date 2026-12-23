@@ -9,7 +9,7 @@ A side-by-side comparison video of a procedural 3D cyberpunk driving simulation:
 | Models | [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) vs [Gemini 4 Neon](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@intheworldofai](https://x.com/intheworldofai) |
-| Original post | 7.7k views · 123 likes · 7 reposts · 17 bookmarks · 4 replies (as of 2026-12-22) |
+| Original post | 7.8k views · 123 likes · 7 reposts · 17 bookmarks · 4 replies (as of 2026-12-23) |
 
 ## Side-by-side output
 
