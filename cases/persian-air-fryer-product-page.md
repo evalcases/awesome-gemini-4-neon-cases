@@ -9,7 +9,7 @@ A screen recording scrolling through a dark, Persian-language product page for a
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Amirali_bm](https://x.com/Amirali_bm) |
-| Original post | 5.7k views · 83 likes · 1 reposts · 42 bookmarks · 11 replies (as of 2026-12-22) |
+| Original post | 5.7k views · 83 likes · 1 reposts · 42 bookmarks · 11 replies (as of 2026-12-23) |
 
 ## Output
 
