@@ -9,7 +9,7 @@ Same prompt and the same pink 1957 Corvette: Gemini 4 Neon with a six-agent swar
 | Models | [Gemini 4 Neon](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@WalterVoell](https://x.com/WalterVoell) |
-| Original post | 85k views · 9 likes · 0 reposts · 3 bookmarks · 2 replies (as of 2026-12-23) |
+| Original post | 93k views · 9 likes · 0 reposts · 3 bookmarks · 2 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 
