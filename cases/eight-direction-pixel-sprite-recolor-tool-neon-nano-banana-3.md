@@ -9,7 +9,7 @@ A screen recording of a pixel-asset tool that makes eight-direction object sprit
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@Cayden970207](https://x.com/Cayden970207) |
-| Original post | 17k views · 376 likes · 28 reposts · 299 bookmarks · 12 replies (as of 2026-12-23) |
+| Original post | 17k views · 376 likes · 28 reposts · 299 bookmarks · 12 replies (as of 2026-12-24) |
 
 ## Output
 
