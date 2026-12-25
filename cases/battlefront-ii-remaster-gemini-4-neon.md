@@ -9,7 +9,7 @@ A 50/50 split screen places the 2005 original Star Wars Battlefront II next to a
 | Model | [Gemini 4 Neon](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Ali_F_Dev](https://x.com/Ali_F_Dev) |
-| Original post | 16k views · 149 likes · 11 reposts · 61 bookmarks · 15 replies (as of 2026-12-24) |
+| Original post | 16k views · 149 likes · 11 reposts · 62 bookmarks · 15 replies (as of 2026-12-25) |
 
 ## Output
 
