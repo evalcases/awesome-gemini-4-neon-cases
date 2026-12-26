@@ -9,7 +9,7 @@ Four stacked versions of the same colorful pixel-art scene with a red vehicle an
 | Models | [Gemini 4 Neon](../README.md) vs [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@StatsWire](https://x.com/StatsWire) |
-| Original post | 6.6k views · 52 likes · 2 reposts · 12 bookmarks · 12 replies (as of 2026-12-25) |
+| Original post | 6.7k views · 52 likes · 2 reposts · 12 bookmarks · 12 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 
