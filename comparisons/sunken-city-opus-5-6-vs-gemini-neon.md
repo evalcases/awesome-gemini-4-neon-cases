@@ -9,7 +9,7 @@ A sunken city built one shot from the same prompt by Claude Opus 5.6 and Gemini 
 | Models | [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) vs [Gemini 4 Neon](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@ZazaGDev](https://x.com/ZazaGDev) |
-| Original post | 38k views · 80 likes · 3 reposts · 34 bookmarks · 21 replies (as of 2026-12-25) |
+| Original post | 38k views · 80 likes · 3 reposts · 33 bookmarks · 21 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 
