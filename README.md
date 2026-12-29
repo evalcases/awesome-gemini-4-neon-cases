@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Build an Engine: Four-Model Comparison** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/build-an-engine-four-models)
 - **[Full prompt included] MiniMax M4 vs Opus 5.5 vs Gemini 4 Neon vs GPT-6.2 Astra: Light Park** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/rezait00-minimax-m4-vs-opus-5-5-light-park)
 
-## Cases (28)
+## Cases (29)
 
 <table>
 <tr>
@@ -65,7 +65,10 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/neon-1950s-short-film"><img src="assets/thumbs/neon-1950s-short-film.jpg" width="200" alt="Neon 1950s-Style Short Film"></a><br><a href="cases/neon-1950s-short-film.md">Neon 1950s-Style Short Film</a> · 👍 154</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-realtime-3d-meadow"><img src="assets/thumbs/mr-salio-gemini-4-neon-realtime-3d-meadow.jpg" width="200" alt="Gemini 4 Neon Real-Time 3D Daisy Meadow"></a><br><a href="cases/mr-salio-gemini-4-neon-realtime-3d-meadow.md">Gemini 4 Neon Real-Time 3D Daisy Meadow</a> · 👍 87</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gemini-4-neon-2027-simulation-timeline"><img src="assets/thumbs/gemini-4-neon-2027-simulation-timeline.jpg" width="200" alt="2027 Gemini Simulation Timeline of Policy and Market Alerts"></a><br><a href="cases/gemini-4-neon-2027-simulation-timeline.md">2027 Gemini Simulation Timeline of Policy and Market Alerts</a> · 👍 50</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mr-salio-gemini-4-neon-voxel-sky-city"><img src="assets/thumbs/mr-salio-gemini-4-neon-voxel-sky-city.jpg" width="200" alt="Gemini 4 Neon Voxel Sky City"></a><br><a href="cases/mr-salio-gemini-4-neon-voxel-sky-city.md">Gemini 4 Neon Voxel Sky City</a> · 👍 68</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oleisgen-gemini-4-neon-semiconductor-cleanroom"><img src="assets/thumbs/oleisgen-gemini-4-neon-semiconductor-cleanroom.jpg" width="200" alt="Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot"></a><br><a href="cases/oleisgen-gemini-4-neon-semiconductor-cleanroom.md">Gemini 4 Neon Directs a Blender Semiconductor Cleanroom Shot</a> · 👍 32</td>
 </tr>
 </table>
