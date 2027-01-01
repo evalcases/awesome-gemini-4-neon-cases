@@ -73,7 +73,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (25)
+## Comparisons (26)
 
 Gemini 4 Neon side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -104,17 +104,18 @@ Gemini 4 Neon side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xmurasame-astra-vs-neon-tall-ship-storm"><img src="assets/thumbs/0xmurasame-astra-vs-neon-tall-ship-storm.jpg" width="200" alt="Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm"></a><br><a href="comparisons/0xmurasame-astra-vs-neon-tall-ship-storm.md">Astra 6.3 vs Gemini 4 Neon: Same Prompt Tall Ship in Storm</a> · 👍 38</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/eight-visual-coding-tasks-four-model-comparison"><img src="assets/thumbs/eight-visual-coding-tasks-four-model-comparison.jpg" width="200" alt="Four Models Compared Across Eight Visual Tasks"></a><br><a href="comparisons/eight-visual-coding-tasks-four-model-comparison.md">Four Models Compared Across Eight Visual Tasks</a> · 👍 58</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pixel-game-scene-neon-opus-sonnet-astra-comparison"><img src="assets/thumbs/pixel-game-scene-neon-opus-sonnet-astra-comparison.jpg" width="200" alt="Same Pixel-Art Game Scene by Gemini 4 Neon, Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra"></a><br><a href="comparisons/pixel-game-scene-neon-opus-sonnet-astra-comparison.md">Same Pixel-Art Game Scene by Gemini 4 Neon, Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra</a> · 👍 52</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/finiyang-astra-vs-neon-bianjing-rainbow-bridge"><img src="assets/thumbs/finiyang-astra-vs-neon-bianjing-rainbow-bridge.jpg" width="200" alt="GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨"></a><br><a href="comparisons/finiyang-astra-vs-neon-bianjing-rainbow-bridge.md">GPT-6.2 Astra vs Gemini 4 Neon 汴京虹桥与西湖烟雨</a> · 👍 29</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 42</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark"><img src="assets/thumbs/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.jpg" width="200" alt="Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark"></a><br><a href="comparisons/ivanfioravanti-gemini-4-neon-vs-grok-4-7-visual-benchmark.md">Gemini 4 Neon vs Grok 4.7: Visual Coding Benchmark</a> · 👍 42</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minimax-m4-vs-gemini-4-neon-stickman-fight"><img src="assets/thumbs/minimax-m4-vs-gemini-4-neon-stickman-fight.jpg" width="200" alt="Stickman Fight: MiniMax M4 vs Gemini 4 Neon"></a><br><a href="comparisons/minimax-m4-vs-gemini-4-neon-stickman-fight.md">Stickman Fight: MiniMax M4 vs Gemini 4 Neon</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/starry-night-mashup-drawing"><img src="assets/thumbs/starry-night-mashup-drawing.jpg" width="200" alt="Starry Night Mashup Drawing"></a><br><a href="comparisons/starry-night-mashup-drawing.md">Starry Night Mashup Drawing</a> · 👍 41</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/geekcatx-m4-neon-astra-schwarzschild-black-hole"><img src="assets/thumbs/geekcatx-m4-neon-astra-schwarzschild-black-hole.jpg" width="200" alt="MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole"></a><br><a href="comparisons/geekcatx-m4-neon-astra-schwarzschild-black-hole.md">MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra: Schwarzschild Black Hole</a> · 👍 13<br><small>Full prompt included</small></td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cruisin-california-webgpu-driving-game-neon-vs-astra"><img src="assets/thumbs/cruisin-california-webgpu-driving-game-neon-vs-astra.jpg" width="200" alt="Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3"></a><br><a href="comparisons/cruisin-california-webgpu-driving-game-neon-vs-astra.md">Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3</a> · 👍 13</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cruisin-california-webgpu-driving-game-neon-vs-astra"><img src="assets/thumbs/cruisin-california-webgpu-driving-game-neon-vs-astra.jpg" width="200" alt="Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3"></a><br><a href="comparisons/cruisin-california-webgpu-driving-game-neon-vs-astra.md">Cruisin' California WebGPU Game: Gemini 4 Neon vs Astra 6.3</a> · 👍 13</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/robot-dog-humanoid-leash-comparison"><img src="assets/thumbs/robot-dog-humanoid-leash-comparison.jpg" width="200" alt="Four Models Animate a Robot Dog Walking a Humanoid"></a><br><a href="comparisons/robot-dog-humanoid-leash-comparison.md">Four Models Animate a Robot Dog Walking a Humanoid</a> · 👍 6</td>
 </tr>
 </table>
