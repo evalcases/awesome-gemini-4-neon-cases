@@ -10,7 +10,7 @@ Four models create 3D scenes, a black-hole shader, a dashboard, technical SVG ar
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Other](https://www.evalcases.com/categories/other) |
 | Tags | One-shot |
 | Author | [@leploutos](https://x.com/leploutos) |
-| Original post | 5.2k views · 58 likes · 4 reposts · 10 bookmarks · 8 replies (as of 2026-12-31) |
+| Original post | 59k views · 272 likes · 12 reposts · 59 bookmarks · 29 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
